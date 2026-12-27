@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+.output/
+dist/
+.tanstack/
+.env
+.env.*
+!.env.example
