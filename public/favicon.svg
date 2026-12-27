@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ÉLVARÉ">
+  <rect width="32" height="32" fill="#141311"/>
+  <g fill="#f4efe6">
+    <polygon points="12.4,4.6 20.2,3.4 21.1,5.8 13.3,7"/>
+    <path d="M8 9.2h15.6v3.15H12.35V9.2H8zm0 6.05h11.15v3.05H12.35v.15H8V15.25zm0 6.15h15.6V27H8v-5.6z"/>
+  </g>
+</svg>
