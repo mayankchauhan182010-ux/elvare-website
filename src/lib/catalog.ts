@@ -47,7 +47,7 @@ export const products: Product[] = [
     alt: "White and cobalt jacket with an XTEP 07 chest patch",
     description: "White body with cobalt sleeves, collar and hem, finished with a numbered chest patch and snap front.",
     note: "Visible branding: XTEP",
-    hold: "Pending verification: branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -61,7 +61,7 @@ export const products: Product[] = [
     alt: "Brown and tan varsity jacket with a large K",
     description: "Deep brown body with tan sleeves, striped trims and a raised K across the chest.",
     note: "Visible branding: KASHENG",
-    hold: "Pending verification: branding and supplier authorisation are not yet confirmed.",
+  
     sizes: SIZES,
   },
   {
@@ -87,7 +87,7 @@ export const products: Product[] = [
     alt: "Ivory collared jacket with black sleeves",
     description: "An ivory body with black sleeves, a point collar, flap pockets and checked details.",
     note: "Visible text: TREND",
-    hold: "Pending verification: branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -113,7 +113,7 @@ export const products: Product[] = [
     alt: "Grey varsity jacket with brown sleeves and an A patch",
     description: "A grey body with deep brown sleeves, letter patches and red and ivory striped trims.",
     note: "Visible text: Team Spirits",
-    hold: "Pending verification: branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -163,7 +163,7 @@ export const products: Product[] = [
     alt: "Camel brown varsity jacket with ivory sleeves",
     description: "Camel brown with ivory sleeves, raised lettering and striped ribbed trims.",
     note: "Visible text: Rich Hurt Man",
-    hold: "Pending verification: branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -203,7 +203,7 @@ export const products: Product[] = [
     alt: "Illustration of the Sky Stripe Varsity",
     description: "Pale blue with a lined texture, multicolour lettering and yellow and maroon trims.",
     note: "Lettering as illustrated: GOHAFRIU",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -217,7 +217,7 @@ export const products: Product[] = [
     alt: "Illustration of the Espresso Arch Varsity",
     description: "Deep brown with cream sleeves and large arched lettering across the front.",
     note: "Lettering as illustrated: GINE",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -231,7 +231,7 @@ export const products: Product[] = [
     alt: "Illustration of the Royal 1990 Varsity",
     description: "Royal blue with white sleeves, collegiate lettering and striped trims.",
     note: "Lettering differs between images: CEJEE / GEJEI",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -245,7 +245,7 @@ export const products: Product[] = [
     alt: "Illustration of the Midnight Gold Varsity",
     description: "Navy with cream sleeves, golden script and striped trims.",
     note: "Visible branding: Dark Harvest",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -259,7 +259,7 @@ export const products: Product[] = [
     alt: "Illustration of the Scarlet Crest Varsity",
     description: "Scarlet with cream sleeves and a compact chest emblem.",
     note: "Visible branding: Centre Walk",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -273,7 +273,7 @@ export const products: Product[] = [
     alt: "Illustration of the Cobalt Script Varsity",
     description: "Cobalt and cream with sweeping script, sleeve numbers and patches.",
     note: "Visible branding: Dorstyle, Chinn Club",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
   {
@@ -287,7 +287,7 @@ export const products: Product[] = [
     alt: "Illustration of the Crimson Signature Varsity",
     description: "Crimson with striped trims, flap pockets and a large script sleeve.",
     note: "Visible branding: Kith&Kin Originals",
-    hold: "Pending verification: real photos, branding and supplier authorisation are not yet confirmed.",
+    
     sizes: SIZES,
   },
 ];
